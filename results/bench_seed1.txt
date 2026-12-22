@@ -1,0 +1,56 @@
+[niebla+sombra] reference relative error (rms over pixels, estimated) = 4.4e-05
+  n=16 done
+  n=64 done
+  n=256 done
+  n=1024 done
+[luz de area+motion blur] reference relative error (rms over pixels, estimated) = 3.4e-05
+  n=16 done
+  n=64 done
+  n=256 done
+  n=1024 done
+[suave 3D] reference relative error (rms over pixels, estimated) = 7.8e-08
+  n=16 done
+  n=64 done
+  n=256 done
+  n=1024 done
+
+Relative RMSE (P=64 pixels x R=48 randomisations each, seed 1; lower is better)
+
+### niebla+sombra
+| n | blanco | R3 | Halton (scr) | Sobol (Owen) | reticulo g azar | reticulo MMD | reticulo MMD impar | reticulo impar+tent |
+|---|---|---|---|---|---|---|---|---|
+| 16 | 3.57e-01 | 2.32e-01 | 2.00e-01 | 1.56e-01 | 2.98e-01 | 2.18e-01 | 2.08e-01 | 1.63e-01 |
+| 64 | 1.85e-01 | 7.16e-02 | 7.07e-02 | 5.95e-02 | 1.42e-01 | 8.45e-02 | 9.35e-02 | 5.36e-02 |
+| 256 | 8.84e-02 | 2.78e-02 | 2.63e-02 | 2.40e-02 | 7.23e-02 | 3.52e-02 | 2.28e-02 | 2.28e-02 |
+| 1024 | 4.45e-02 | 1.34e-02 | 1.08e-02 | 9.54e-03 | 4.73e-02 | 2.30e-02 | 2.32e-02 | 8.97e-03 |
+n=16 ratio vs Sobol(Owen) [90% bootstrap over pixels]: blanco 2.29 [2.20,2.38]; R3 1.49 [1.44,1.54]; Halton (scr) 1.28 [1.25,1.31]; Sobol (Owen) 1.00 [1.00,1.00]; reticulo g azar 1.90 [1.83,1.98]; reticulo MMD 1.40 [1.34,1.45]; reticulo MMD impar 1.33 [1.29,1.38]; reticulo impar+tent 1.04 [1.00,1.09]
+n=64 ratio vs Sobol(Owen) [90% bootstrap over pixels]: blanco 3.10 [2.97,3.25]; R3 1.20 [1.16,1.25]; Halton (scr) 1.19 [1.16,1.22]; Sobol (Owen) 1.00 [1.00,1.00]; reticulo g azar 2.39 [2.23,2.57]; reticulo MMD 1.42 [1.38,1.46]; reticulo MMD impar 1.57 [1.52,1.63]; reticulo impar+tent 0.90 [0.87,0.93]
+n=256 ratio vs Sobol(Owen) [90% bootstrap over pixels]: blanco 3.69 [3.51,3.89]; R3 1.16 [1.12,1.20]; Halton (scr) 1.10 [1.07,1.13]; Sobol (Owen) 1.00 [1.00,1.00]; reticulo g azar 3.02 [2.58,3.45]; reticulo MMD 1.47 [1.42,1.52]; reticulo MMD impar 0.95 [0.92,0.99]; reticulo impar+tent 0.95 [0.92,1.00]
+n=1024 ratio vs Sobol(Owen) [90% bootstrap over pixels]: blanco 4.66 [4.45,4.88]; R3 1.41 [1.36,1.46]; Halton (scr) 1.13 [1.10,1.16]; Sobol (Owen) 1.00 [1.00,1.00]; reticulo g azar 4.96 [3.79,6.01]; reticulo MMD 2.41 [2.32,2.50]; reticulo MMD impar 2.44 [2.35,2.52]; reticulo impar+tent 0.94 [0.90,0.98]
+ratio vs Sobol(Owen) at n=1024: blanco 4.66, R3 1.41, Halton (scr) 1.13, Sobol (Owen) 1.00, reticulo g azar 4.96, reticulo MMD 2.41, reticulo MMD impar 2.44, reticulo impar+tent 0.94
+
+### luz de area+motion blur
+| n | blanco | R3 | Halton (scr) | Sobol (Owen) | reticulo g azar | reticulo MMD | reticulo MMD impar | reticulo impar+tent |
+|---|---|---|---|---|---|---|---|---|
+| 16 | 1.59e-01 | 8.12e-02 | 1.18e-01 | 1.25e-01 | 9.50e-02 | 6.97e-02 | 7.68e-02 | 1.97e-01 |
+| 64 | 7.81e-02 | 4.07e-02 | 4.59e-02 | 4.29e-02 | 4.65e-02 | 2.76e-02 | 2.78e-02 | 3.95e-02 |
+| 256 | 3.96e-02 | 1.99e-02 | 1.80e-02 | 1.71e-02 | 2.25e-02 | 1.36e-02 | 1.01e-02 | 1.42e-02 |
+| 1024 | 1.98e-02 | 1.23e-02 | 7.06e-03 | 6.44e-03 | 1.15e-02 | 5.08e-03 | 5.29e-03 | 5.46e-03 |
+n=16 ratio vs Sobol(Owen) [90% bootstrap over pixels]: blanco 1.28 [1.23,1.32]; R3 0.65 [0.63,0.67]; Halton (scr) 0.94 [0.91,0.97]; Sobol (Owen) 1.00 [1.00,1.00]; reticulo g azar 0.76 [0.74,0.78]; reticulo MMD 0.56 [0.54,0.58]; reticulo MMD impar 0.62 [0.59,0.64]; reticulo impar+tent 1.57 [1.53,1.62]
+n=64 ratio vs Sobol(Owen) [90% bootstrap over pixels]: blanco 1.82 [1.76,1.87]; R3 0.95 [0.92,0.98]; Halton (scr) 1.07 [1.04,1.10]; Sobol (Owen) 1.00 [1.00,1.00]; reticulo g azar 1.08 [1.04,1.13]; reticulo MMD 0.64 [0.61,0.67]; reticulo MMD impar 0.65 [0.62,0.67]; reticulo impar+tent 0.92 [0.88,0.96]
+n=256 ratio vs Sobol(Owen) [90% bootstrap over pixels]: blanco 2.32 [2.25,2.39]; R3 1.17 [1.09,1.24]; Halton (scr) 1.05 [1.02,1.09]; Sobol (Owen) 1.00 [1.00,1.00]; reticulo g azar 1.32 [1.24,1.40]; reticulo MMD 0.79 [0.76,0.83]; reticulo MMD impar 0.59 [0.57,0.61]; reticulo impar+tent 0.83 [0.80,0.86]
+n=1024 ratio vs Sobol(Owen) [90% bootstrap over pixels]: blanco 3.07 [2.96,3.18]; R3 1.91 [1.76,2.05]; Halton (scr) 1.10 [1.06,1.13]; Sobol (Owen) 1.00 [1.00,1.00]; reticulo g azar 1.78 [1.62,1.95]; reticulo MMD 0.79 [0.75,0.82]; reticulo MMD impar 0.82 [0.78,0.87]; reticulo impar+tent 0.85 [0.80,0.90]
+ratio vs Sobol(Owen) at n=1024: blanco 3.07, R3 1.91, Halton (scr) 1.10, Sobol (Owen) 1.00, reticulo g azar 1.78, reticulo MMD 0.79, reticulo MMD impar 0.82, reticulo impar+tent 0.85
+
+### suave 3D
+| n | blanco | R3 | Halton (scr) | Sobol (Owen) | reticulo g azar | reticulo MMD | reticulo MMD impar | reticulo impar+tent |
+|---|---|---|---|---|---|---|---|---|
+| 16 | 1.46e-01 | 4.73e-02 | 1.08e-01 | 1.18e-01 | 5.88e-02 | 2.82e-02 | 6.36e-02 | 1.13e-01 |
+| 64 | 7.43e-02 | 2.18e-02 | 3.90e-02 | 4.06e-02 | 2.85e-02 | 1.13e-02 | 6.23e-03 | 5.54e-02 |
+| 256 | 3.74e-02 | 6.43e-03 | 1.32e-02 | 9.67e-03 | 1.48e-02 | 2.56e-03 | 1.99e-03 | 2.71e-03 |
+| 1024 | 1.83e-02 | 1.29e-03 | 3.19e-03 | 1.94e-03 | 6.37e-03 | 9.87e-04 | 9.87e-04 | 7.15e-04 |
+n=16 ratio vs Sobol(Owen) [90% bootstrap over pixels]: blanco 1.24 [1.20,1.27]; R3 0.40 [0.38,0.42]; Halton (scr) 0.92 [0.89,0.94]; Sobol (Owen) 1.00 [1.00,1.00]; reticulo g azar 0.50 [0.47,0.52]; reticulo MMD 0.24 [0.23,0.25]; reticulo MMD impar 0.54 [0.52,0.56]; reticulo impar+tent 0.95 [0.92,0.98]
+n=64 ratio vs Sobol(Owen) [90% bootstrap over pixels]: blanco 1.83 [1.78,1.88]; R3 0.54 [0.52,0.56]; Halton (scr) 0.96 [0.93,0.99]; Sobol (Owen) 1.00 [1.00,1.00]; reticulo g azar 0.70 [0.67,0.73]; reticulo MMD 0.28 [0.26,0.30]; reticulo MMD impar 0.15 [0.14,0.16]; reticulo impar+tent 1.36 [1.31,1.42]
+n=256 ratio vs Sobol(Owen) [90% bootstrap over pixels]: blanco 3.86 [3.74,4.00]; R3 0.66 [0.64,0.69]; Halton (scr) 1.36 [1.32,1.41]; Sobol (Owen) 1.00 [1.00,1.00]; reticulo g azar 1.53 [1.38,1.67]; reticulo MMD 0.27 [0.25,0.28]; reticulo MMD impar 0.21 [0.19,0.22]; reticulo impar+tent 0.28 [0.27,0.29]
+n=1024 ratio vs Sobol(Owen) [90% bootstrap over pixels]: blanco 9.44 [9.15,9.71]; R3 0.67 [0.63,0.70]; Halton (scr) 1.64 [1.60,1.69]; Sobol (Owen) 1.00 [1.00,1.00]; reticulo g azar 3.29 [2.69,3.82]; reticulo MMD 0.51 [0.46,0.55]; reticulo MMD impar 0.51 [0.47,0.55]; reticulo impar+tent 0.37 [0.35,0.38]
+ratio vs Sobol(Owen) at n=1024: blanco 9.44, R3 0.67, Halton (scr) 1.64, Sobol (Owen) 1.00, reticulo g azar 3.29, reticulo MMD 0.51, reticulo MMD impar 0.51, reticulo impar+tent 0.37
